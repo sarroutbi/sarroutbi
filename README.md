@@ -28,7 +28,7 @@ I have experience in the following areas:
 * Object Oriented Programming
 * OpenShift/Kubernetes, with experience on [operator development](https://github.com/openshift/nbde-tang-server)
 * Podman/Docker
-* Python programming (language I teach at University)
+* Python programming
 * Rust programming (to a lesser extent)
 * Scripting (mainly through Bash)
 * Software Design and Development
@@ -113,7 +113,6 @@ This is a list of other projects I have minimally contributed to:
     <a href="https://github.com/sarroutbi">Github Profile</a> |
     <a href="https://www.linkedin.com/in/sergio-arroutbi-9995a4b/">LinkedIn Profile</a> |
     <a href="https://www.redhat.com/en/authors/sergio-arroutbi">Main Job</a> |
-    <a href="https://gestion2.urjc.es/pdi/ver/sergio.arroutbi">Teaching</a> |
 </p>
 <hr>
 
