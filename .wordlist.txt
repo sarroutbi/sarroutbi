@@ -79,6 +79,8 @@ pkcs11-provider
 Podman
 podman
 Politécnica
+PQC
+pqc
 RamaLama
 Ramalama
 ramalama
