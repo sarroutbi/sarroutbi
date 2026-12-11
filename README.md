@@ -12,7 +12,7 @@ Previously, I have worked in different industries such as Information Technology
 ## Current Focus
 At this moment, I am focused on:
 * Implementation of Push Model for [rust-keylime](https://github.com/keylime/rust-keylime/pulls?q=is%3Apr+author%3Asarroutbi) repository
-* Leading [NBDE technology](https://access.redhat.com/articles/6987053) efforts in on [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)
+* Leading [NBDE technology](https://access.redhat.com/articles/6987053) efforts on [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift)
 * PQC migration of NBDE components [tang](https://github.com/latchset/tang/pull/165), [clevis](https://github.com/latchset/clevis/pull/583)
 
 ## Technical Experience
