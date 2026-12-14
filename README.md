@@ -60,8 +60,9 @@ Apart from contributions to previous repositories, I am main developer and maint
 * [nbde-tang-server](https://github.com/openshift/nbde-tang-server)
 
 Regarding test development, I collaborate with [RedHat Special Projects Security](https://github.com/RedHat-SP-Security/tests/commits?author=sarroutbi) upstream tests repository. I work mostly with [tang-operator-tests](https://github.com/RedHat-SP-Security/tang-operator-tests)) suite, although I have contributed to other test suites:
-* [RedHat-SP-Security](https://github.com/RedHat-SP-Security) / [common-cloud-orchestration](https://github.com/RedHat-SP-Security/common-cloud-orchestration)
 * [RedHat-SP-Security](https://github.com/RedHat-SP-Security) / [attestation-operator-tests](https://github.com/RedHat-SP-Security/attestation-operator-tests)
+* [RedHat-SP-Security](https://github.com/RedHat-SP-Security) / [common-cloud-orchestration](https://github.com/RedHat-SP-Security/common-cloud-orchestration)
+* [RedHat-SP-Security](https://github.com/RedHat-SP-Security) / [keylime-tests](https://github.com/RedHat-SP-Security/keylime-tests)
 
 I also contributed to [DEE HMS](https://github.com/dee-hms/), an initiative to provide a Disk Encryption Experience Hosted Managed Service in [ConsoleDot](https://github.com/RedHatInsights). Here are the repositories that were created regarding this project:
 * [dee-hms-deployment](https://github.com/dee-hms/dee-hms-deployment)
